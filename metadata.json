@@ -1,0 +1,6 @@
+{
+  "name": "TugasTim",
+  "description": "Aplikasi web manajemen tugas tim bergaya papan kanban dengan autentikasi httpOnly, hak akses per proyek, pembaruan realtime SSE, deteksi konflik versi, dan unggah lampiran tervalidasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
